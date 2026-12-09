@@ -1,1 +1,1 @@
-# AI-Phishing-Detection-Capstone
+# AI-Phishing-Detection-Capstone (Avi Capstone project)
